@@ -17,6 +17,69 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
 
 > **Now:** Senior Software Engineer at **ISC**, on banking switch software: ISO 8583 acquirer and issuer flows, NDC and the ATM host.
 
+## Apps & tools people use
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/Nexdrop"><img src="assets/cards/nexdrop.jpg" alt="Nexdrop download manager" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/Nexdrop">Nexdrop</a></b> <sub>· 119 downloads</sub>
+      <br>Download manager for Windows: multi-connection, exact resume, streams and torrents. ~9 MB.
+      <br><sub><code>Rust</code> <code>Tokio</code> <code>Tauri</code> <code>React</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/ClipVault"><img src="assets/cards/clipvault.jpg" alt="ClipVault clipboard history" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/ClipVault">ClipVault</a></b> <sub>· 111 downloads</sub>
+      <br>Clipboard history that remembers everything and keeps it encrypted, with local OCR.
+      <br><sub><code>Rust</code> <code>Tauri</code> <code>SQLCipher</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/SyncPlay"><img src="assets/cards/syncplay.jpg" alt="SyncPlay watch-party player" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/SyncPlay">SyncPlay</a></b> <sub>· + <a href="https://github.com/AMIRSRAD/SyncPlayAndroid">Android</a></sub>
+      <br>Watch-party player: local files or streams kept in sync with friends, with chat, reactions and voice.
+      <br><sub><code>C++</code> <code>Win32</code> <code>libmpv</code> <code>ImGui</code> <code>Kotlin</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/Legion-Y540-Keyboard-Fix"><img src="assets/cards/legion.jpg" alt="Legion Y540 keyboard firmware fix diagram" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/Legion-Y540-Keyboard-Fix">Legion Y540 Keyboard Fix</a></b> <sub>· ★ 5</sub>
+      <br>Reverse-engineered the keyboard firmware and bootloader to fix a bug Lenovo never fixed, plus a safe open-source updater.
+      <br><sub><code>C</code> <code>Python</code> <code>Ghidra</code> <code>Firmware</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/RouteFinder"><img src="assets/cards/routefinder.jpg" alt="RouteFinder per-app VPN routing" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/RouteFinder">RouteFinder</a></b> <sub>· 62 downloads</sub>
+      <br>Pick, app by app, what goes through the VPN and what stays on the normal connection.
+      <br><sub><code>C#</code> <code>WinUI 3</code> <code>WFP</code> <code>WireGuard</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/BufferX"><img src="assets/cards/bufferx.jpg" alt="BufferX ISO 8583 workbench" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/BufferX">BufferX</a></b>
+      <br>ISO 8583 workbench: decode, edit and rebuild buffers. MAC, PIN blocks, TLV, crypto tools.
+      <br><sub><code>C++</code> <code>WebAssembly</code> <code>Tauri</code> <code>React</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/Fragments"><img src="assets/cards/fragments.jpg" alt="Fragments private journal" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/Fragments">Fragments</a></b>
+      <br>A private, password-protected journal for stories, photos and the people in them.
+      <br><sub><code>Rust</code> <code>Tauri</code> <code>React</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AMIRSRAD/TypeShift"><img src="assets/cards/typeshift.jpg" alt="TypeShift image converter" width="100%"></a>
+      <br><b><a href="https://github.com/AMIRSRAD/TypeShift">TypeShift</a></b>
+      <br>Offline media converter that gets images right: HEIC, HDR JPEG with gain maps, WebP.
+      <br><sub><code>Rust</code> <code>Tauri</code> <code>libheif</code></sub>
+    </td>
+  </tr>
+</table>
+
+**Also:** [**CLearn**](https://github.com/AMIRSRAD/CLearn): offline C++ course, from first lesson to performance engineering. `C#`
+
 ## The platform
 
 *Three pieces, one idea: business logic lives in visual flows, not in engine code.*
@@ -55,58 +118,6 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
 </table>
 
 <sub>Work projects are private. The showcase repos have screenshots and feature tours, no source.</sub>
-
-## Apps people download
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/Nexdrop"><img src="assets/cards/nexdrop.jpg" alt="Nexdrop download manager" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/Nexdrop">Nexdrop</a></b> <sub>· 119 downloads</sub>
-      <br>Download manager for Windows: multi-connection, exact resume, streams and torrents. ~9 MB.
-      <br><sub><code>Rust</code> <code>Tokio</code> <code>Tauri</code> <code>React</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/ClipVault"><img src="assets/cards/clipvault.jpg" alt="ClipVault clipboard history" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/ClipVault">ClipVault</a></b> <sub>· 111 downloads</sub>
-      <br>Clipboard history that remembers everything and keeps it encrypted, with local OCR.
-      <br><sub><code>Rust</code> <code>Tauri</code> <code>SQLCipher</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/RouteFinder"><img src="assets/cards/routefinder.jpg" alt="RouteFinder per-app VPN routing" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/RouteFinder">RouteFinder</a></b> <sub>· 62 downloads</sub>
-      <br>Pick, app by app, what goes through the VPN and what stays on the normal connection.
-      <br><sub><code>C#</code> <code>WinUI 3</code> <code>WFP</code> <code>WireGuard</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/BufferX"><img src="assets/cards/bufferx.jpg" alt="BufferX ISO 8583 workbench" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/BufferX">BufferX</a></b>
-      <br>ISO 8583 workbench: decode, edit and rebuild buffers. MAC, PIN blocks, TLV, crypto tools.
-      <br><sub><code>C++</code> <code>WebAssembly</code> <code>Tauri</code> <code>React</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/Fragments"><img src="assets/cards/fragments.jpg" alt="Fragments private journal" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/Fragments">Fragments</a></b>
-      <br>A private, password-protected journal for stories, photos and the people in them.
-      <br><sub><code>Rust</code> <code>Tauri</code> <code>React</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AMIRSRAD/TypeShift"><img src="assets/cards/typeshift.jpg" alt="TypeShift image converter" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/TypeShift">TypeShift</a></b>
-      <br>Offline media converter that gets images right: HEIC, HDR JPEG with gain maps, WebP.
-      <br><sub><code>Rust</code> <code>Tauri</code> <code>libheif</code></sub>
-    </td>
-  </tr>
-</table>
-
-**Also:**
-[**Legion Y540 Keyboard Fix**](https://github.com/AMIRSRAD/Legion-Y540-Keyboard-Fix): reverse-engineered the keyboard firmware and patched a bug the vendor never fixed. `C` `Ghidra`
-· [**SyncPlay**](https://github.com/AMIRSRAD/SyncPlay) + [Android](https://github.com/AMIRSRAD/SyncPlayAndroid): watch-party player that keeps friends in sync. `C++` `libmpv` `Kotlin`
-· [**CLearn**](https://github.com/AMIRSRAD/CLearn): offline C++ course, from first lesson to performance engineering. `C#`
 
 ## Stack
 
