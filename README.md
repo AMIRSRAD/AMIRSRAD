@@ -20,6 +20,7 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
 ## The platform
 
 *Three pieces, one idea: business logic lives in visual flows, not in engine code.*
+
 **Runtime** (C++20, private) runs the flows, headed on ATMs or headless as a switch service. **FlowCraft** draws them. **HwBridge** drives the hardware.
 
 <table>
@@ -125,9 +126,3 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
 
 **Banking:** ISO 8583 · NDC · CEN/XFS · MAC (X9.19, ISO 9797-1) · PIN blocks ISO-0/1/3/4 · OTA rollouts with PKI
 <br>**Windows:** Win32 · MFC · WPF · WinUI 3 · WebView2 · WFP · kiosk lockdown
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AMIRSRAD/AMIRSRAD/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AMIRSRAD/AMIRSRAD/output/snake.svg">
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/AMIRSRAD/AMIRSRAD/output/snake.svg" width="100%">
-</picture>
