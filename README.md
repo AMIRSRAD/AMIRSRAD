@@ -23,13 +23,13 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AMIRSRAD/Nexdrop"><img src="assets/cards/nexdrop.jpg" alt="Nexdrop download manager" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/Nexdrop">Nexdrop</a></b> <sub>· 119 downloads</sub>
+      <br><b><a href="https://github.com/AMIRSRAD/Nexdrop">Nexdrop</a></b>
       <br>Download manager for Windows: multi-connection, exact resume, streams and torrents. ~9 MB.
       <br><sub><code>Rust</code> <code>Tokio</code> <code>Tauri</code> <code>React</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AMIRSRAD/ClipVault"><img src="assets/cards/clipvault.jpg" alt="ClipVault clipboard history" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/ClipVault">ClipVault</a></b> <sub>· 111 downloads</sub>
+      <br><b><a href="https://github.com/AMIRSRAD/ClipVault">ClipVault</a></b>
       <br>Clipboard history that remembers everything and keeps it encrypted, with local OCR.
       <br><sub><code>Rust</code> <code>Tauri</code> <code>SQLCipher</code></sub>
     </td>
@@ -51,7 +51,7 @@ At GSS I built, alone, a **C++ platform** (engine, visual editor, hardware layer
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AMIRSRAD/RouteFinder"><img src="assets/cards/routefinder.jpg" alt="RouteFinder per-app VPN routing" width="100%"></a>
-      <br><b><a href="https://github.com/AMIRSRAD/RouteFinder">RouteFinder</a></b> <sub>· 62 downloads</sub>
+      <br><b><a href="https://github.com/AMIRSRAD/RouteFinder">RouteFinder</a></b>
       <br>Pick, app by app, what goes through the VPN and what stays on the normal connection.
       <br><sub><code>C#</code> <code>WinUI 3</code> <code>WFP</code> <code>WireGuard</code></sub>
     </td>
